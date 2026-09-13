@@ -53,6 +53,12 @@ bindkey '^[[B' history-search-forward
 export PATH="$PATH:/Users/wreger/.lmstudio/bin"
 # End of LM Studio CLI section
 
+# Load custom shell functions
+for function_file in ~/.zsh/functions/*.zsh; do
+    [[ -r "$function_file" ]] && source "$function_file"
+done
+unset function_file
+
 source <(switcher init zsh)
 source <(switch completion zsh)
 eval "$(mise activate zsh)"

@@ -35,3 +35,7 @@ alias ia="open $1 -a /Applications/iA\ Writer.app"
 
 # OpenTofu / Terraform Alias
 alias terraform="tofu"
+
+
+# Openstack
+alias o="openstack"
