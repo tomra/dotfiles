@@ -1,2 +1,5 @@
+[keys.global]
+quit = "ctrl-q"
+
 [skin]
 name = "catppuccin-mocha"
