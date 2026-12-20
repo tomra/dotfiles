@@ -1,135 +1,290 @@
-# Required taps
-tap "esolitos/ipa"
-
-tap "homebrew/cask-fonts"
-tap "abue-ammar/tinycast"
-
-# Regular brew formulas
-brew "airbuddy"
-brew "azure-cli"
-brew "bat"
-brew "bartender"
-brew "bitwarden-cli"
-brew "bottom"
-brew "brew-cask-upgrade"
-brew "certbot"
-brew "ctop"
-brew "curl"
-brew "dust"
-brew "eza"
-brew "font-hack-nerd-font"
-brew "fd"
-brew "fzf"
-brew "gemini-cli"
-brew "git"
-brew "git-crypt"
-brew "git-review"
-brew "gnupg"
-brew "glances"
-brew "golang"
-brew "ipcalc"
-brew "ipmitool"
-brew "jo"
-brew "jq"
-brew "kubectl"
-brew "lego"
-brew "mas"
-brew "mise"
-brew "mosh"
-brew "mtr"
-brew "neovim"
-brew "nono"
-brew "opencode"
-brew "opentofu"
-brew "pass"
-brew "podman"
-brwe "pv"
-brew "pyenv"
-brew "pyenv-virtualenv"
-brew "python@3.14"
-brew "ripgrep"
-brew "rsync"
-brew "s3cmd"
-brew "sdk2"
-brew "slides"
-brew "sniffnet"
-brew "nklmilojevic/sofka/sofka"
-brew "sshpass"
-brew "starship"
-brew "synology-drive"
-brew "syntax-highlight"
-brew "tealdeer"
-brew "tig"
-brew "tmux"
-brew "tree"
-brew "tree-sitter"
-brew "tuckr"
-brew "watch"
-brew "wget"
+tap "anomalyco/tap"
+tap "danielfoehrkn/switch", trusted: { formulae: ["switcher"] }
+tap "docker/tap", trusted: true
+tap "hcmhcs/tap"
+tap "homebrew/services"
+tap "libracoder/kiri", trusted: { formulae: ["kiri"], casks: ["kiri"] }
+tap "netbirdio/tap", trusted: true
+tap "nklmilojevic/sofka"
+tap "osx-cross/arm"
+tap "osx-cross/avr"
+tap "qmk/qmk"
+tap "satrik/togglemute"
+tap "stackitcloud/tap"
+tap "steipete/tap"
+tap "theboredteam/boring-notch", "https://github.com/TheBoredTeam/homebrew-boring-notch"
+# Unicode conversion routines, fast
+brew "simdutf"
+# WHATWG-compliant and fast URL parser written in modern C++
+brew "ada-url"
+# Perceptual video quality assessment based on multi-method fusion
+brew "libvmaf"
+# General-purpose data compression with high compression ratio
 brew "xz"
+# Official Amazon AWS command-line interface
+brew "awscli"
+# Microsoft Azure CLI 2.0
+brew "azure-cli"
+# Programmable completion for Bash 3.2
+brew "bash-completion"
+# Clone of cat(1) with syntax highlighting and Git integration
+brew "bat"
+# Core application library for C
+brew "glib"
+# X.Org: Core X11 protocol client library
+brew "libx11"
+# X.Org: Library for common extensions to the X11 protocol
+brew "libxext"
+# Tool to obtain certs from Let's Encrypt and autoenable HTTPS
+brew "certbot"
+# Top-like interface for container metrics
+brew "ctop"
+# Get a file from an HTTP, HTTPS or FTP server
+brew "curl"
+# Modern, maintained replacement for ls
+brew "eza"
+# Simple, fast and user-friendly alternative to find
+brew "fd"
+# Command-line fuzzy finder written in Go
+brew "fzf"
+# JPEG image codec that aids compression and decompression
+brew "jpeg-turbo"
+# GitHub command-line tool
+brew "gh"
+# Distributed revision control system
+brew "git"
+# Enable transparent encryption/decryption of files in a git repo
+brew "git-crypt"
+# Submit git branches to gerrit for review
+brew "git-review"
+# Audit git repos for secrets
+brew "gitleaks"
+# Alternative to top/htop
+brew "glances"
+# GNU Privacy Guard (OpenPGP)
+brew "gnupg"
+# Open source programming language to build simple/reliable/efficient software
+brew "go"
+# Graph visualization software from AT&T and Bell Labs
+brew "graphviz"
+# C port of the HdrHistogram
+brew "hdrhistogram_c"
+# Kubernetes package manager
+brew "helm"
+# Agent multiplexer that lives in your terminal
+brew "herdr"
+# Command-line benchmarking tool
+brew "hyperfine"
+# Calculate various network masks, etc. from a given IP address
+brew "ipcalc"
+# Utility for IPMI control with kernel driver or LAN interface
+brew "ipmitool"
+# Serializes the output of command-line tools to structured JSON output
+brew "jc"
+# Command-line pager for JSON data
+brew "jless"
+# JSON output from a shell
+brew "jo"
+# Lightweight and flexible command-line JSON processor
+brew "jq"
+# OpenID Connect authentication plugin for kubectl
+brew "kubelogin"
+# Kubernetes command-line interface
+brew "kubernetes-cli"
+# Let's Encrypt client and ACME library
+brew "lego"
+# Curses-based tool for viewing and analyzing log files
+brew "lnav"
+# Just-In-Time Compiler (JIT) for the Lua programming language
+brew "luajit"
+# Bare libuv bindings for lua
+brew "luv"
+# Mac App Store command-line interface
+brew "mas"
+# Polyglot runtime manager (asdf rust clone)
+brew "mise"
+# Deep clean and optimize your Mac
+brew "mole"
+# Remote terminal application
+brew "mosh"
+# 'traceroute' and 'ping' in a single tool
+brew "mtr"
+# Incremental parsing library
+brew "tree-sitter"
+# Ambitious Vim-fork focused on extensibility and agility
+brew "neovim"
+# SIMD-accelerated C++ JSON parser
+brew "simdjson"
+# Open-source, cross-platform JavaScript runtime environment
+brew "node"
+# Search tool like grep and The Silver Searcher
+brew "ripgrep"
+# AI coding agent, built for the terminal
+brew "opencode", link: false
+# Drop-in replacement for Terraform. Infrastructure as Code Tool
+brew "opentofu"
+# Display directories as trees (with optional color/HTML output)
+brew "tree"
+# Password manager
+brew "pass"
+# Interpreted, interactive, object-oriented programming language
+brew "python@3.13"
+# Utility that provides fast incremental file transfer
+brew "rsync"
+# Command-line tool for the Amazon S3 service
+brew "s3cmd"
+# SDL2 compatibility layer that uses SDL3 behind the scenes
+brew "sdl2-compat"
+# Terminal based presentation tool
+brew "slides"
+# Kubernetes TUI, reimagined in Rust
+brew "sofka"
+# Cross-shell prompt for astronauts
+brew "starship"
+# Organize software neatly under a single directory tree (e.g. /usr/local)
+brew "stow"
+# Very fast implementation of tldr in Rust
+brew "tealdeer"
+# Text interface for Git repositories
+brew "tig"
+# Terminal multiplexer
+brew "tmux"
+# Parser generator tool
+brew "tree-sitter-cli"
+# Super powered replacement for GNU Stow
+brew "tuckr"
+# Extremely fast Python package installer and resolver, written in Rust
+brew "uv"
+# Executes a program periodically, showing output fullscreen
+brew "watch"
+# Internet file retriever
+brew "wget"
+# Library to create, extract, and modify Windows Imaging files
+brew "wimlib"
+# Tools for the WireGuard secure network tunnel
+brew "wireguard-tools"
+# Blazing fast terminal file manager written in Rust, based on async I/O
 brew "yazi"
+# Fish-like fast/unobtrusive autosuggestions for zsh
 brew "zsh-autosuggestions"
+# Fish shell like syntax highlighting for zsh
 brew "zsh-syntax-highlighting"
-brew "zstd"
-
-# Casks
+# The kubectx for operators.
+brew "danielfoehrkn/switch/switch", trusted: true
+# AirPods companion app
+cask "airbuddy", pin: true
+# Menu bar tool to limit maximum charging percentage
 cask "aldente"
+# Application launcher and productivity software
 cask "alfred"
+# Memory training application
 cask "anki"
-cask "arc"
-cask "bartender"
-cask "TheBoredTeam/boring-notch/boring-notch"
-cask "brave-browser"
+# E-books management software
 cask "calibre"
+# Contacts manager
 cask "cardhop"
+# Open links in any browser
 cask "choosy"
+# Terminal-based AI coding assistant
 cask "claude-code"
-cask "codexbar"
+cask "steipete/tap/codexbar"
+# Chromium-based web browser
+cask "cra"
+# Open-source web browser
+cask "crest-browser"
+# Collect, organise, edit and annotate documents
+cask "devonthink", pin: true
+# Voice and text chat software
+cask "discord"
+# Productivity app
 cask "dropzone"
-# cask "devonthink" -> install manually the version 3
+# Calendar software
 cask "fantastical"
+# Per-application volume mixer, equalizer, and audio router
 cask "finetune"
+# Offline voice-to-text dictation app with AI enhancement
+cask "fluidvoice"
+# Hack patched with Nerd Fonts developer icons
+cask "font-hack-nerd-font"
+# Hosts file editor/manager
 cask "gas-mask"
+# Disk space cleaner that finds and deletes duplicated and similar files
 cask "gemini"
-cask "ghostty"
+# Homebrew's official GUI
 cask "homebrew-app"
+# Free and open-source media player
 cask "iina"
+# Free tool to convert HEIC to JPEG and HEVC to MP4
 cask "imazing-converter"
+# System monitoring app
 cask "istat-menus"
+# File archiver
 cask "keka"
+# Blocks all Keyboard and TouchBar input
 cask "keyboardcleantool"
+# Container runtime that runs Docker images in a Linux VM
+cask "kiri"
+# GPU-based terminal emulator
 cask "kitty"
-cask "ledger-wallet"
-cask "little-snitch"
+# Host-based application firewall
+cask "little-snitch", pin: true
+# Discover, download, and run local LLMs
 cask "lm-studio"
+# Open-source Dropbox client
 cask "maestral"
-cask "microsoft-teams"
+# Tool to control external monitor brightness & volume
 cask "monitorcontrol"
+# Htop on steroids
+cask "neohtop"
+# Knowledge base that works on top of a local folder of plain text Markdown files
 cask "obsidian"
-cask "ollama"
+# PDF reader, editor and annotator
 cask "pdf-expert"
+# Desktop client for Proton Pass
+cask "proton-pass"
+# Quick Look generator for Markdown files
 cask "qlmarkdown"
-cask "raycast"
+# HTTP client that helps testing and describing APIs
 cask "rapidapi"
+# Terminal multiplexer with persistent sessions
+cask "rex-app"
+# Build, run, and govern agents across the software development lifecycle
+cask "docker/tap/sbx", trusted: true
+# Instant screen translation for macOS - capture or select text to translate
+cask "hcmhcs/tap/screentranslate", trusted: true
+# Tool that provides consistent, highly configurable symbols for apps
+cask "sf-symbols"
+# Instant messaging application focusing on security
 cask "signal"
+# Dictation and transcription app with AI-powered editing
 cask "spokenly"
+# Music streaming service
+cask "spotify"
+# A command-line interface to manage STACKIT resources.
+cask "stackitcloud/tap/stackit", trusted: true
+# Quicklook extension for source files
 cask "syntax-highlight"
-cask "threema@beta"
+# Menu bar manager
+cask "thaw"
+# Application launcher and productivity tool
 cask "tinycast"
+# macOS Menu Bar App to mute/unmute the microphone
+cask "satrik/togglemute/togglemute", trusted: true
+# OpenVPN client with AppleScript support
 cask "viscosity"
+# Web browser with built-in email client focusing on customization and control
 cask "vivaldi"
-cask "wireshark"
+# Voice to text app
+cask "voiceink"
+# Network protocol analyzer
 cask "wireshark-app"
+# Gecko based web browser
 cask "zen"
-
-
-# App Store apps
 mas "AdBlock Pro", id: 1018301773
 mas "Affinity Photo", id: 824183456
-mas "Airmail", id: 918858936
 mas "Amphetamine", id: 937984704
+mas "AusweisApp", id: 948660805
 mas "Color Picker", id: 641027709
-mas "Conjuu ES", id: 827143313
 mas "File Viewer", id: 495987613
 mas "Goodnotes", id: 1444383602
 mas "iA Writer", id: 775737590
@@ -139,12 +294,18 @@ mas "MQTT Explorer", id: 1455214828
 mas "Network Radar", id: 507659816
 mas "NiceCopy", id: 6737711441
 mas "Numbers", id: 409203825
+mas "Prime Video", id: 545519333
 mas "Reeder", id: 1529448980
-mas "Secrets", id: 1591056366
 mas "Slack", id: 803453959
 mas "SnippetsLab", id: 1006087419
 mas "Strongbox", id: 1481853033
 mas "Things", id: 904280696
-mas "Wifi Signal", id: 525912054
+mas "Vulpo", id: 6758255800
+mas "WiFi Signal", id: 525912054
 mas "WireGuard", id: 1451685025
 mas "Yoink", id: 457622435
+cargo "mdbook"
+cargo "mdbook-graphviz"
+cargo "mdbook-linkcheck"
+cargo "mdbook-plantuml"
+npm "@anthropic-ai/claude-code"
