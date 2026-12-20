@@ -15,9 +15,6 @@ alias emptytrash="sudo rm -rfv /Volumes/*/.Trashes; sudo rm -rfv ~/.Trash; sudo 
 alias show="defaults write com.apple.finder AppleShowAllFiles -bool true && killall Finder"
 alias hide="defaults write com.apple.finder AppleShowAllFiles -bool false && killall Finder"
 
-# Docker - Lima
-alias docker="podman"
-
 # Some Aliases for plugins
 alias vim='nvim'
 alias vi='nvim'
