@@ -28,7 +28,7 @@ return {
 		merge_keywords = false, -- use only keywords listed above, don't include defaults
 		highlight = {
 			before = "",
-			keyword = "wide_bg",
+			keyword = "bg",
 			after = "fg",
 			-- Listing the pattern twice is a workaround. The trailing : shall be optional,
 			-- which should work with e.g. :\? or :\= or :\{,1} or some other vim regex magic,
